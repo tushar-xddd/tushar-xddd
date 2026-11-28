@@ -182,21 +182,22 @@ Scripts and tools designed to reduce manual work and improve speed.
 
 ## GitHub Analytics
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tushar-xddd&bg_color=090011&color=C084FC&line=7F00FF&point=F5D0FE&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tushar-xddd&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="Profile Stats" />
+<img width="49%" src="https://streak-stats.demolab.com?user=tushar-xddd&hide_border=true&background=090011&stroke=7F00FF&ring=C084FC&fire=F5D0FE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C084FC&sideLabels=C084FC&dates=FFFFFF" alt="GitHub Streak" />
 
 <br><br>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tushar-xddd&theme=radical" alt="Profile Stats" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tushar-xddd&theme=radical" alt="Repos Per Language" />
+### Core Competencies & Language Distribution
+
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,cs,rust,react,nextjs,prisma,cloudflare&theme=dark" alt="Core Technologies" />
 
 <br><br>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tushar-xddd&theme=radical" alt="Most Commit Language" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tushar-xddd&theme=radical&utcOffset=5.5" alt="Productive Time" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=tushar-xddd&hide_border=true&background=090011&stroke=7F00FF&ring=C084FC&fire=F5D0FE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C084FC&sideLabels=C084FC&dates=FFFFFF" alt="GitHub Streak" />
+<img src="https://img.shields.io/badge/TypeScript-45%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Node.js%20%2F%20JavaScript-25%25-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Python-15%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/C%23%20%26%20Rust-10%25-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C# and Rust" />
+<img src="https://img.shields.io/badge/Cloud%20%26%20Databases-5%25-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloud" />
 
 </div>
 
